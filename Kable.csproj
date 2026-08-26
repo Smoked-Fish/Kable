@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>netstandard2.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <LangVersion>preview</LangVersion>
+        <Nullable>enable</Nullable>
+        <Authors>Espy</Authors>
+
+        <BepInExPluginGuid>espy.kable</BepInExPluginGuid>
+        <Product>Kable</Product>
+        <Version>1.0.0</Version>
+
+        <UnityVersion>2020.3.4</UnityVersion>
+        <BepInExVersion>5.4.21</BepInExVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="BepInEx.Core" Version="$(BepInExVersion)" IncludeAssets="compile" PrivateAssets="all" />
+        <PackageReference Include="BepInEx.PluginInfoProps" Version="2.1.0" PrivateAssets="all" />
+        <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.5.0-beta.2" PrivateAssets="all" IncludeAssets="build" />
+        <PackageReference Include="UnityEngine.Modules" Version="$(UnityVersion)" IncludeAssets="compile" PrivateAssets="all" />
+    </ItemGroup>
+    
+</Project>
